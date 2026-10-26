@@ -1,5 +1,7 @@
 # App UI/UX Automation & Visual Proof Skill
 
+> This document describes the visual-proof workflow. For operating an app without global mouse or keyboard injection, use the installable [app-scoped-control skill](skills/app-scoped-control/SKILL.md). It requires the optional local MCP controller and may report controls as unsupported.
+
 ## Purpose
 
 This skill helps Codex automate and assess desktop app workflows through visual evidence, step-by-step screenshots, accessibility and window inspection, honest blocker classification, and claim-safe reporting.

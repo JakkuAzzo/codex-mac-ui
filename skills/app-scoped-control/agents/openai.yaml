@@ -1,0 +1,6 @@
+interface:
+  display_name: "App-Scoped Control"
+  short_description: "Control Mac app windows without global clicks"
+  default_prompt: "Use $app-scoped-control to work in a Mac app without moving the shared pointer."
+policy:
+  allow_implicit_invocation: true
